@@ -43,14 +43,34 @@
     transition: all 0.4s ease-in-out;
 
     &:hover {
-        background-color: lightgray;
-        color: white;
+        transform: scale3d(1.1,1.1,1.1);
+        background-color: rgba(109, 109, 110);    
+        color: black;
         cursor: pointer;
     }
 }
 
+.topp{
+    font-size: 15px;
+    color: lightgrey;
+    padding: 10px 20px;
+    border-radius: 40px;
+    transition: all 0.4s ease-in-out;
+    background-color: rgba(109, 109, 110);    
+    color: white;
+    cursor: pointer;
+
+    &:hover {
+    transform: scale3d(1.1,1.1,1.1);
+    color: black;
+    } 
+}
 .drop {
     margin-left: -18px;
+
+    &:hover {
+    color: black;
+    } 
 }
 
 .three {
@@ -164,15 +184,21 @@
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: white;
     font-size: 18px;
-    top: 335px;
+    top: 25px;
     left: 30px;
     cursor: pointer;
+}
+
+.name{
+    height: 60px;
+    width: 280px;
+/* text-align: right; */
 }
 
 .pause{
     display: flex;
     gap: 20px;
-    margin-top: 30px;
+    margin-top: 20px;
 }
 
 .info{
@@ -206,7 +232,7 @@
     background-color: black;
     color: lightgray;
     font-size: 11px;
-    margin-top: 5px;
+    /* margin-top: 5px; */
     &:hover{
         cursor: pointer;
     }
