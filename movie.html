@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - Netflix</title>
+    <link rel="stylesheet" href="./css/movie.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="home.html" class="logo" aria-label="Netflix Home">
+                <img src="./Netflix Images/Logo/netflix-vector-asset-17.svg" alt="Netflix">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="shows.html">Shows</a></li>
+                <li><a href="movie.html" class="active" aria-current="page">Movies</a></li>
+                <li><a href="#action">Games</a></li>
+                <li><a href="#top-10">New &amp; Popular</a></li>
+                <li><a href="my_netflix_page.html">My Netflix</a></li>
+                <li>
+                    <details class="more-menu">
+                        <summary><span>More</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M11.6 6.5c.15 0 .22.18.12.28l-3.48 3.48a.33.33 0 0 1-.48 0L4.28 6.78a.17.17 0 0 1 .12-.28z"/></svg></summary>
+                        <div class="dropdown-menu">
+                            <a href="#because-ikka">Because You Watched</a>
+                            <a href="#top-picks">Top Picks</a>
+                            <a href="#thriller-horror">Thrillers &amp; Horror</a>
+                            <a href="#comedy-romance">Comedy &amp; Romance</a>
+                        </div>
+                    </details>
+                </li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="#top-picks" class="icon-btn" aria-label="Search"><img src="./Netflix Images/Logo/magnifying-glass-medium.svg" alt="" width="22" height="22"></a>
+                <a href="#top-10" class="icon-btn notification" aria-label="Notifications"><img src="./Netflix Images/Logo/bell-medium.svg" alt="" width="22" height="22"><span class="badge">8</span></a>
+                <a href="#" class="kids-link"><img src="./Netflix Images/Image/netflix-square-image-220.png" alt="Children" width="34" height="34"><span>Children</span></a>
+                <a href="my_netflix_page.html" class="profile-link" aria-label="Profile"><img src="./Netflix Images/Image/netflix-square-image-331.png" alt="Profile" width="34" height="34"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M11.6 6.5c.15 0 .22.18.12.28l-3.48 3.48a.33.33 0 0 1-.48 0L4.28 6.78a.17.17 0 0 1 .12-.28z"/></svg></a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="movies-subbar" aria-label="Movies header and genres">
+        <div class="subbar-left">
+            <h1 class="page-heading">Movies</h1>
+            <details class="genre-dropdown">
+                <summary><span>Genres</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M11.6 6.5c.15 0 .22.18.12.28l-3.48 3.48a.33.33 0 0 1-.48 0L4.28 6.78a.17.17 0 0 1 .12-.28z"/></svg></summary>
+                <div class="dropdown-menu">
+                    <a href="#action">Action</a>
+                    <a href="#comedy-romance">Comedy</a>
+                    <a href="#thriller-horror">Horror &amp; Thriller</a>
+                    <a href="#top-picks">Bollywood</a>
+                    <a href="#top-10">Top 10 India</a>
+                    <a href="#my-list">My List</a>
+                </div>
+            </details>
+        </div>
+        <div class="subbar-pills">
+            <a href="#top-picks">Top Picks</a>
+            <a href="#top-10">Top 10</a>
+            <a href="#action">Action</a>
+            <a href="#thriller-horror">Thrillers</a>
+            <a href="#comedy-romance">Comedies</a>
+        </div>
+    </section>
+
+    <main class="movies-main">
+
+        <section class="hero" aria-label="Featured title">
+            <img src="./home_assets/hero_images/friends-feature-image.jpg" alt="Friends" class="hero-img">
+            <video class="hero-video" src="./home_assets/hero_videos/236 Seconds Of Friends 1080P.mp4" poster="./home_assets/hero_images/friends-feature-image.jpg" autoplay muted loop playsinline></video>
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-content">
+                <span class="hero-kicker">FEATURED SPOTLIGHT</span>
+                <h2 class="hero-title">FRIENDS</h2>
+                <p class="hero-meta">
+                    <span class="match">99% Match</span>
+                    <span>Comedy</span> &bull; <span>1994</span> &bull; <span>10 Seasons</span> &bull;
+                    <span class="age-badge">U/A 13+</span>
+                </p>
+                <p class="hero-text">
+                    A Beautiful, Happy and Memorable Journey of Friends. Follow six 20-something pals as they navigate work, life, and love in Manhattan.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#top-picks" class="btn btn-play">&#9654; Play</a>
+                    <a href="#my-list" class="btn btn-info">&#9432; More Info</a>
+                </div>
+            </div>
+            <span class="hero-badge">U/A 13+</span>
+        </section>
+
+        <section class="row" id="because-ikka">
+            <h2>Because you watched Ikka</h2>
+            <div class="track">
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-167.webp" alt="418" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 08m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Dark<i>&bull;</i>Suspenseful<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-189.webp" alt="Irumudi" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 15m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Emotional<i>&bull;</i>Gritty<i>&bull;</i>Drama</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-183.webp" alt="Haiku" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>1h 58m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Heartfelt<i>&bull;</i>Romantic<i>&bull;</i>Poetic</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-164.webp" alt="Daayra" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 12m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Tense<i>&bull;</i>Investigative<i>&bull;</i>Crime</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-390.webp" alt="Ranabaali" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 28m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Fierce<i>&bull;</i>Action<i>&bull;</i>Period</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-166.webp" alt="Don" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 51m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Stylish<i>&bull;</i>Slick<i>&bull;</i>Crime Chase</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-194.webp" alt="Raid 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 19m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Intense<i>&bull;</i>Smart<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-051.webp" alt="Court: State vs A Nobody" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 25m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Gripping<i>&bull;</i>Legal<i>&bull;</i>Drama</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-049.webp" alt="Haq" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 10m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Thoughtful<i>&bull;</i>Emotional<i>&bull;</i>Courtroom</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-139.webp" alt="Sikandar Ka Muqaddar" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 23m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Clever<i>&bull;</i>Suspenseful<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-140.webp" alt="Con City" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 06m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Witty<i>&bull;</i>Slick<i>&bull;</i>Con Game</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-144.webp" alt="CBI 5: The Brain" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 43m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Cerebral<i>&bull;</i>Suspense<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-190.webp" alt="New York" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 33m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Dramatic<i>&bull;</i>Emotional<i>&bull;</i>Thriller</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-196.webp" alt="Karthik Calling Karthik" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 15m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Mind-Bending<i>&bull;</i>Eerie<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#because-ikka" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-203.webp" alt="Inspector Zende" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>1h 54m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Sharp<i>&bull;</i>Witty<i>&bull;</i>Detective</p>
+                    </div></div></a>
+            </div>
+        </section>
+
+        <section class="row" id="top-picks">
+            <h2>Today's Top Picks for You</h2>
+            <div class="track">
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-017.webp" alt="Fukrey Returns" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 21m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Absurd<i>&bull;</i>Goofy<i>&bull;</i>Con Game</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-166.webp" alt="Don" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 51m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Stylish<i>&bull;</i>Slick<i>&bull;</i>Action</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-170.webp" alt="Don 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 28m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Slick<i>&bull;</i>High-Stakes<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-168.webp" alt="Spider-Man: Brand New Day" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 24m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Exciting<i>&bull;</i>Heroic<i>&bull;</i>Adventure</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-171.webp" alt="Dhamaal 4" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 14m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Wacky<i>&bull;</i>Slapstick<i>&bull;</i>Comedy</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-013.webp" alt="Dhoom" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 09m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Adrenaline<i>&bull;</i>Flashy<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-421.webp" alt="Sultan" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 50m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Inspiring<i>&bull;</i>Passionate<i>&bull;</i>Sports</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-008.webp" alt="Tiger Zinda Hai" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 41m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Explosive<i>&bull;</i>Patriotic<i>&bull;</i>Spy</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-118.webp" alt="Dangal" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U</span><span>2h 41m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Uplifting<i>&bull;</i>Emotional<i>&bull;</i>Biopic</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-117.webp" alt="PK" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 33m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Quirky<i>&bull;</i>Heartwarming<i>&bull;</i>Satire</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-124.webp" alt="Sanju" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 35m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Candid<i>&bull;</i>Dramatic<i>&bull;</i>Biopic</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-176.webp" alt="Rockstar" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 39m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Soulful<i>&bull;</i>Passionate<i>&bull;</i>Musical</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-420.webp" alt="Gully Boy" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 34m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Gritty<i>&bull;</i>Inspiring<i>&bull;</i>Music</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-153.jpg" alt="Demon Slayer: Infinity Castle" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 20m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Visceral<i>&bull;</i>Epic<i>&bull;</i>Anime</p>
+                    </div></div></a>
+                <a href="#top-picks" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-114.webp" alt="Bahubali: The Conclusion" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 47m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Grand<i>&bull;</i>Heroic<i>&bull;</i>Epic</p>
+                    </div></div></a>
+            </div>
+        </section>
+
+        <section class="row" id="top-10">
+            <h2>Top 10 Movies in India Today</h2>
+            <div class="track track-top10">
+                <a href="#top-10" class="top"><span class="rank">1</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-037.webp" alt="418" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">2</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-038.webp" alt="Spider-Man: Brand New Day" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">3</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-039.webp" alt="Haiku" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">4</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-040.webp" alt="Daayra" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">5</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-041.webp" alt="Ranabaali" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">6</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-011.webp" alt="Manglik" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">7</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-045.webp" alt="Gajab Raat" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">8</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-046.webp" alt="Baththa" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">9</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-047.webp" alt="Don't Trouble the Trouble" loading="lazy"></span></a>
+                <a href="#top-10" class="top"><span class="rank">10</span><span class="poster"><img src="./Netflix Images/Image/netflix-poster-042.webp" alt="Steps" loading="lazy"></span></a>
+            </div>
+        </section>
+
+        <section class="row" id="thriller-horror">
+            <h2>Horror &amp; Thriller Movies</h2>
+            <div class="track">
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-204.webp" alt="Maa" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>2h 11m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Chilling<i>&bull;</i>Supernatural<i>&bull;</i>Horror</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-125.webp" alt="Bhool Bhulaiyaa" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 39m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Spooky<i>&bull;</i>Comedic<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-191.webp" alt="Talaash" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 19m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Moody<i>&bull;</i>Haunting<i>&bull;</i>Suspense</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-067.webp" alt="Khufiya" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>2h 37m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Shadowy<i>&bull;</i>Slow-Burn<i>&bull;</i>Espionage</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-069.webp" alt="Do Patti" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 07m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Twisty<i>&bull;</i>Emotional<i>&bull;</i>Suspense</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-027.webp" alt="Shaque" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 02m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Paranoid<i>&bull;</i>Tense<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-235.webp" alt="Dead-End Job" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>1h 56m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Ominous<i>&bull;</i>Dark<i>&bull;</i>Horror</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-064.webp" alt="Mardaani 3" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>2h 14m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Gritty<i>&bull;</i>Relentless<i>&bull;</i>Crime</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-094.webp" alt="Murder Mubarak" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 21m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Quirky<i>&bull;</i>Twisty<i>&bull;</i>Whodunnit</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-058.webp" alt="Aileen: Queen of the Serial Killers" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>1h 48m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Chilling<i>&bull;</i>True Crime<i>&bull;</i>Dark</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-199.webp" alt="HIT: The First Case" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 12m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Intense<i>&bull;</i>Investigative<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-193.webp" alt="Deva" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 35m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Explosive<i>&bull;</i>Edgy<i>&bull;</i>Thriller</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-142.webp" alt="Blast" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 04m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">High-Tension<i>&bull;</i>Gripping<i>&bull;</i>Thriller</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-184.webp" alt="The Blue Road" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 09m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Atmospheric<i>&bull;</i>Noir<i>&bull;</i>Mystery</p>
+                    </div></div></a>
+                <a href="#thriller-horror" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-065.webp" alt="Kartavya" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 18m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Gritty<i>&bull;</i>Tense<i>&bull;</i>Crime</p>
+                    </div></div></a>
+            </div>
+        </section>
+
+        <section class="row" id="my-list">
+            <h2>My List</h2>
+            <div class="track">
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-050.webp" alt="Ikka" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 16m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Sharp<i>&bull;</i>Gripping<i>&bull;</i>Courtroom</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-194.webp" alt="Raid 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 19m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Intense<i>&bull;</i>Smart<i>&bull;</i>Crime</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-201.webp" alt="Pushpa 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>3h 20m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Mass<i>&bull;</i>Fiery<i>&bull;</i>Action</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-200.webp" alt="HIT: The Third Case" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>2h 37m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Brutal<i>&bull;</i>Twisty<i>&bull;</i>Investigation</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-195.webp" alt="Maareesan" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 24m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Emotional<i>&bull;</i>Layered<i>&bull;</i>Thriller</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-006.webp" alt="Animal" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>3h 21m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Raw<i>&bull;</i>Intense<i>&bull;</i>Crime Drama</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-192.webp" alt="Lucky Baskhar" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 30m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Clever<i>&bull;</i>Thrilling<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-014.webp" alt="Lakshya" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U</span><span>3h 05m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Inspiring<i>&bull;</i>Epic<i>&bull;</i>War Drama</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-016.webp" alt="Rocket Singh" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U</span><span>2h 30m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Clever<i>&bull;</i>Feel-Good<i>&bull;</i>Comedy</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-057.webp" alt="Shyam Singha Roy" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 37m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Romantic<i>&bull;</i>Mystical<i>&bull;</i>Period</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-091.webp" alt="Saiyaara" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 18m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Soulful<i>&bull;</i>Romantic<i>&bull;</i>Musical</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-101.webp" alt="Laal Singh Chaddha" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 39m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Heartfelt<i>&bull;</i>Nostalgic<i>&bull;</i>Drama</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-198.webp" alt="Kara" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 12m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Intense<i>&bull;</i>Emotional<i>&bull;</i>Action</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-187.webp" alt="Steps" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U</span><span>1h 42m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Magical<i>&bull;</i>Fun<i>&bull;</i>Family</p>
+                    </div></div></a>
+                <a href="#my-list" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-148.webp" alt="Ohh My Dog" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U</span><span>2h 01m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Heartwarming<i>&bull;</i>Sweet<i>&bull;</i>Family</p>
+                    </div></div></a>
+            </div>
+        </section>
+
+        <section class="row" id="action">
+            <h2>Action Movies</h2>
+            <div class="track">
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-012.webp" alt="War 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 44m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Explosive<i>&bull;</i>Slick<i>&bull;</i>Spy Action</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-116.webp" alt="War" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 34m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Adrenaline<i>&bull;</i>Stylish<i>&bull;</i>Thriller</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-112.webp" alt="Jawan: Extended Cut" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 56m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Electrifying<i>&bull;</i>Heroic<i>&bull;</i>Action</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-113.webp" alt="Kalki 2898 AD" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>3h 00m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Futuristic<i>&bull;</i>Mythic<i>&bull;</i>Sci-Fi</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-149.webp" alt="Leo" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 44m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Fierce<i>&bull;</i>Gritty<i>&bull;</i>Action</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-202.webp" alt="Chhaava" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 41m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Epic<i>&bull;</i>Valiant<i>&bull;</i>Historical</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-010.webp" alt="Dhoom 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 32m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Stylish<i>&bull;</i>Fast-Paced<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-120.webp" alt="Ek Tha Tiger" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 13m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Thrilling<i>&bull;</i>Romantic<i>&bull;</i>Spy</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-138.webp" alt="Sooryavanshi" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 25m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">High-Octane<i>&bull;</i>Heroic<i>&bull;</i>Cop Action</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-007.webp" alt="Border 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 16+</span><span>2h 52m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Patriotic<i>&bull;</i>Intense<i>&bull;</i>War</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-005.webp" alt="Dhurandhar" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>2h 38m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Raw<i>&bull;</i>Fierce<i>&bull;</i>Crime Action</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-004.webp" alt="Alpha" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 16m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Sleek<i>&bull;</i>Relentless<i>&bull;</i>Spy</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-205.webp" alt="Tehran" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 08m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Tense<i>&bull;</i>Tactical<i>&bull;</i>Geopolitical</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-412.webp" alt="Kingdom: Saamrajya" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 34m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Grand<i>&bull;</i>Fierce<i>&bull;</i>Period Action</p>
+                    </div></div></a>
+                <a href="#action" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-111.webp" alt="Raja Shivaji" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 45m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Heroic<i>&bull;</i>Majestic<i>&bull;</i>Historical</p>
+                    </div></div></a>
+            </div>
+        </section>
+
+        <section class="row" id="comedy-romance">
+            <h2>Comedy &amp; Feel-Good Movies</h2>
+            <div class="track">
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-017.webp" alt="Fukrey Returns" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 21m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Absurd<i>&bull;</i>Goofy<i>&bull;</i>Con Game</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-108.webp" alt="Golmaal 3" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 19m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Goofy<i>&bull;</i>Chaotic<i>&bull;</i>Ensemble</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-009.webp" alt="Housefull 3" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 20m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Silly<i>&bull;</i>Loud<i>&bull;</i>Slapstick</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-018.webp" alt="Jolly LLB 3" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 26m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Witty<i>&bull;</i>Satirical<i>&bull;</i>Courtroom</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-177.webp" alt="Chennai Express" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 21m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Breezy<i>&bull;</i>Lively<i>&bull;</i>Rom-Com</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-025.webp" alt="Tu Jhoothi Main Makkaar" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 39m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Playful<i>&bull;</i>Romantic<i>&bull;</i>Family</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-416.webp" alt="Zindagi Na Milegi Dobara" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 33m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Feel-Good<i>&bull;</i>Adventurous<i>&bull;</i>Friendship</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-122.webp" alt="Dil Chahta Hai" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>3h 03m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Iconic<i>&bull;</i>Witty<i>&bull;</i>Friendship</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-415.webp" alt="Dil Dhadakne Do" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 50m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Sparkling<i>&bull;</i>Witty<i>&bull;</i>Family</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-023.webp" alt="Happy New Year" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U</span><span>3h 00m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Festive<i>&bull;</i>Goofy<i>&bull;</i>Heist</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-026.webp" alt="Band Baaja Baaraat" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 19m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Charming<i>&bull;</i>Vibrant<i>&bull;</i>Rom-Com</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-423.webp" alt="Tanu Weds Manu" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>1h 53m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Quirky<i>&bull;</i>Spunky<i>&bull;</i>Rom-Com</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-015.webp" alt="Tanu Weds Manu Returns" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">U/A 13+</span><span>2h 08m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Hilarious<i>&bull;</i>Witty<i>&bull;</i>Rom-Com</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-048.webp" alt="OMG 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>2h 36m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Bold<i>&bull;</i>Thoughtful<i>&bull;</i>Satire</p>
+                    </div></div></a>
+                <a href="#comedy-romance" class="card"><div class="card-preview">
+                    <div class="card-media"><img src="./Netflix Images/Image/netflix-banner-053.webp" alt="Ted 2" loading="lazy"><span class="mute-btn" aria-hidden="true"></span></div>
+                    <div class="card-info">
+                        <div class="card-actions"><span class="act play"></span><span class="act add"></span><span class="act like"></span><span class="act more"></span></div>
+                        <p class="card-meta-line"><span>Film</span><span class="meta-rating">A</span><span>1h 55m</span><span class="meta-hd">HD</span></p>
+                        <p class="card-tags">Irreverent<i>&bull;</i>Raunchy<i>&bull;</i>Buddy Comedy</p>
+                    </div></div></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="social" aria-label="Social Media">
+            <a href="#" aria-label="Facebook"><img src="./Netflix Images/Logo/facebook-medium.svg" alt="Facebook" width="24" height="24"></a>
+            <a href="#" aria-label="Instagram"><img src="./Netflix Images/Logo/instagram-medium.svg" alt="Instagram" width="24" height="24"></a>
+            <a href="#" aria-label="X"><img src="./Netflix Images/Logo/xtwitter-medium.svg" alt="X" width="24" height="24"></a>
+            <a href="#" aria-label="YouTube"><img src="./Netflix Images/Logo/youtube-medium.svg" alt="YouTube" width="24" height="24"></a>
+        </div>
+        <ul class="footer-links">
+            <li><a href="#">Audio Description</a></li>
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Media Centre</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Legal Notices</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Corporate Information</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <p class="copy">&copy; 1997-2026 Netflix, Inc.</p>
+    </footer>
+
+</body>
+
+</html>
