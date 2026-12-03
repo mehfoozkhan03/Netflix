@@ -21,132 +21,139 @@ img {
 }
 
 /* Navbar */
-.one {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    height: 70px;
+.nav{
     width: 100%;
-    background-color: black;
-    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #141414;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 1.5rem /*2.8rem 4%*/;
+    gap: 2rem;
+    margin: 0 auto;
+    max-width: 90rem;
+}
+
+.logo{
+    flex-shrink: 0;
+}
+
+.logo img{
+    display: block;
+    height: 28px;
+    width: auto;
+}
+
+.nav-options{
+    display: flex;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    gap: 28px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    flex-wrap: nowrap;
+
+    & > a{
+        text-decoration: none;
+        color: #c6aaaa;
+        background-color: #141414;
+        padding: 10px 14px;
+        border-radius: 999px;
+        transition: color 0.3s ease-in-out transform 0.4s ease-in-out;
+
+        /* & > span{
+            color: #c6aaaa;
+        } */
+    }
+
+}
+
+.more-drop{
+    display: flex;
+    text-align: center;
+    gap: 16px;
+    color: #c6aaaa;
+    transition: color 0.3s ease-in-out transform 0.4s ease-in-out;
+
+    & > :first-child{
+        line-height: 1.45;
+    }
+
+    & > :nth-child(2){
+        font-size: larger;
+        line-height: 1.2;
+    }
+}
+
+.nav-options > a.active {
+    background-color: #3a3839;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.nav-options a:hover, .nav-options a:hover /*span*/ {
+color: white;
+transform: scale(1.06);
+font-weight: 700;
+}
+
+/* .nav-options > a:first-child {
+    font-weight: 700;
+    color: #ffffff;
+} */
+
+.nav-symbol{
     display: flex;
     align-items: center;
     justify-content: center;
-    /* padding: 0 max(20px, calc((100% - 1350px) / 2));  keeps content centred */
-    gap: 85px;
-}
+    gap: 1.8rem;
+    font-size: 16px;
 
-.two {
-    display: flex;
-    align-items: center;
-    /* justify-content: center; */
-    /* margin: auto; */
-    /* gap: 35px; */
-}
-
-.main {
-    height: 50px;
-    width: 100px;
-    &:hover {
-        cursor: pointer;
+    & > a .material-symbols-outlined{
+        font-size: 1.6rem;
+        color: white;
     }
 }
 
-.top {
-    font-size: 15px;
-    color: lightgrey;
-    padding: 10px 20px;
-    border-radius: 40px;
-    transition: all 0.4s ease-in-out;
-    &:hover {
-        transform: scale3d(1.1,1.1,1.1);
-        background-color: rgba(109, 109, 110);
-        color: black;
-        cursor: pointer;
-    }
-}
-
-.topp {
-    font-size: 15px;
-    color: lightgrey;
-    padding: 10px 20px;
-    border-radius: 40px;
-    transition: all 0.4s ease-in-out;
-    background-color: rgba(109, 109, 110);
-    color: white;
-    cursor: pointer;
-    &:hover {
-        transform: scale3d(1.1,1.1,1.1);
-        color: black;
-    }
-}
-
-.drop {
-    margin-left: -18px;
-    &:hover {
-        color: black;
-    }
-}
-
-.three {
-    /* margin: auto; */
-    display: flex;
-}
-
-.four {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    /* margin: auto; */
-}
-
-.notification {
+.notifications{
     position: relative;
-}
 
-.eight {
-    position: absolute;
-    top: -7px;
-    right: -8px;
-    font-size: 10px;
-    line-height: 15px;
-    height: 16px;
-    width: 18px;
-    text-align: center;
-    background-color: red;
-    border-radius: 50%;
-    font-weight: 600;
-}
-
-.kids {
-    height: 35px;
-    width: 35px;
-    border-radius: 5px;
-    &:hover {
-        cursor: pointer;
+    & > .eight{
+        position: absolute;
+        background-color: red;
+        border-radius: 50%;
+        color: white;
+        width: 1.1rem;
+        height: 1rem;
+        line-height: 1.2;
+        text-align: center;
+        font-size: 12px;
+        top: -5px;
+        right: -6px;
+        padding: 0 3px;
     }
 }
 
-.smile {
-    height: 35px;
-    width: 35px;
-    /* margin-left: -5px; */
-    border-radius: 5px;
-    &:hover {
-        cursor: pointer;
+.nav-symbol a{
+    text-decoration: none;
+    color: white;
+}
+
+.kid-option, .smile-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    & > img{
+        border-radius: 0.3rem;
     }
 }
-
-.child {
-    margin-left: -15px;
-    font-size: 13px;
-}
-
-.bell, .search {
-    &:hover {
-        cursor: pointer;
-    }
-}
-
-.down {}
 
 /* Movies Header */
 .movies-subbar, .movies-main {
