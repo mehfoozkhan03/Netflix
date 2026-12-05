@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+body {
+    background: #000;
+    color: white;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin: 4rem 4rem 5rem 4rem;
+}
+
+.head h1 {
+    font-size: 2rem;
+    font-weight: lighter;
+}
+
+label {
+    font-size: 1.1rem;
+    padding-right: 5px;
+}
+
+select {
+    /* border: 2px solid white; */
+    background: black;
+    margin-left: 5px;
+    color: white;
+    padding: 2px 4px;
+}
+
+.img {
+
+    margin: 0rem 0.3rem 3rem;
+    width: 227px;
+    height: 127px;
+    border-radius: 5px;
+}
+
+.container {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    /* display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    place-items: center; */
+}
+
+.img-container {
+    transition:  0.5s ease-in-out .1s;
+    z-index: 0;
+}
+
+.img-container:hover {
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+
+
+/* dev */
+
+
+.one {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        height: 70px;
+        width: 100%;
+        background-color: black;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* padding: 0 max(20px, calc((100% - 1350px) / 2));  keeps content centred */
+        gap: 85px;
+    }
+
+    .two {
+        display: flex;
+        align-items: center;
+        /* justify-content: center; */
+        /* margin: auto; */
+        /* gap: 35px; */
+    }
+
+    .main {
+        height: 50px;
+        /* width: 100px; */
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+    .top {
+        font-size: 15px;
+        color: lightgrey;
+        padding: 10px 20px;
+        border-radius: 40px;
+        transition: all 0.4s ease-in-out;
+
+        &:hover {
+            transform: scale3d(1.1, 1.1, 1.1);
+            background-color: rgba(109, 109, 110);
+            color: black;
+            cursor: pointer;
+        }
+    }
+
+    .topp {
+        font-size: 15px;
+        color: lightgrey;
+        padding: 10px 20px;
+        border-radius: 40px;
+        transition: all 0.4s ease-in-out;
+        background-color: rgba(109, 109, 110);
+        color: white;
+        cursor: pointer;
+        margin-left: 1rem;
+
+        &:hover {
+            transform: scale3d(1.1, 1.1, 1.1);
+            color: black;
+        }
+        
+    }
+
+    .drop {
+        margin-left: -15px;
+        padding-right: 5px;
+        color: lightgray;
+
+        &:hover {
+            color:black;
+        }
+    }
+
+    .three {
+        /* margin: auto; */
+        display: flex;
+    }
+
+    .four {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        /* margin: auto; */
+    }
+
+    .notification {
+        position: relative;
+    }
+
+    .eight {
+        position: absolute;
+        top: -7px;
+        right: -8px;
+        font-size: 10px;
+        line-height: 15px;
+        height: 16px;
+        width: 18px;
+        text-align: center;
+        background-color: red;
+        border-radius: 50%;
+        font-weight: 600;
+    }
+
+    .kids {
+        height: 35px;
+        width: 35px;
+        border-radius: 5px;
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+    .smile {
+        height: 35px;
+        width: 35px;
+        /* margin-left: -5px; */
+        border-radius: 5px;
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+    .child {
+        margin-left: -15px;
+        font-size: 13px;
+    }
+
+    .bell,
+    .search {
+        &:hover {
+            cursor: pointer;
+        }
+
+
+    }
+
+    .down {
+        margin-left: -15px;
+    }
+
+
+
+
+    .last {
+        display: grid;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        height: 200px;
+        /* width: 100%; */
+        background-color: black;
+        color: lightgray;
+        font-size: 11px;
+
+        /* margin-top: 5px; */
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+    .footer {
+        display: grid;
+        /* width: 76%; */
+        margin: auto;
+        line-height: 33px;
+    }
+
+    .foot {
+        display: grid;
+        grid-template-columns: repeat(4, 50px);
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+
+    .detail {
+        display: grid;
+        grid-template-columns: repeat(4, 210px);
+    }
+
+    .details {
+        margin-top: 10px;
+    }
