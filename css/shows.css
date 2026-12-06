@@ -61,10 +61,6 @@
     background-color: #FFFFFF33;
     color: white;
     cursor: pointer;
-
-    &:hover {
-        /* transform: scale3d(1.1, 1.1, 1.1); */
-    }
 }
 
 .to{
