@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netflix</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Netflix India</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
 </head>
 
 <body>
@@ -13,29 +14,438 @@
     <!-- Hero Section -->
 
     <header class="hero">
-        <img src="././assets/images/bg/bg-img.jpg" class="hero-bg" alt="Netflix Background">
+
+        <!-- Background Image -->
+        <img class="hero-bg" src="./assets/images/bg/bg-img.jpg" alt="Netflix Background">
+
         <nav class="navbar">
-            <h1 class="logo">NETFLIX</h1>
+
+            <!-- <h1 class="logo">NETFLIX</h1> -->
+            <img class="logo-img" src="./assets/images/logo/netflix-logo.svg" alt="Netflix Logo">
+
             <div class="nav-buttons">
-                <button class="language">English</button>
+                <button class="language">
+
+                    <span class="material-symbols-outlined">translate</span>
+                    <select class="language-select">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+
+                    <span class="material-symbols-outlined">arrow_drop_down</span>
+
+                </button>
                 <button class="sign-in">Sign In</button>
             </div>
+
         </nav>
 
         <div class="hero-content">
+
             <h1>Unlimited movies,<br>shows, and more</h1>
+
             <h3>Starts at ₹149. Cancel at any time.</h3>
+
             <p>
                 Ready to watch? Enter your email to create or restart your membership.
             </p>
 
             <div class="email-box">
+
                 <input type="email" placeholder="Email address">
-                <button>Get Started</button>
+
+                <button>
+                    Get Started
+                    <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+
             </div>
+
         </div>
 
     </header>
+
+    <!-- Netflix Curved Line -->
+
+    <div class="curve-container">
+        <div class="curve"></div>
+    </div>
+
+
+    <!-- Trending Section -->
+
+    <section class="trending">
+
+        <h2>Trending Now</h2>
+
+        <div class="trending-wrapper">
+
+            <div class="movie-container">
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_1.png" id="movie1"
+                        alt="1">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img1.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_2.png" id="movie2"
+                        alt="2">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img2.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_3.png" id="movie3"
+                        alt="3">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img3.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_4.png" id="movie4"
+                        alt="4">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img4.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_5.png" id="movie5"
+                        alt="5">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img5.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_6.png" id="movie6"
+                        alt="6">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img6.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_7.png" id="movie7"
+                        alt="7">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img7.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_8.png" id="movie8"
+                        alt="8">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img8.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_9.png" id="movie9"
+                        alt="9">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img9.webp" alt="Movie">
+                </div>
+
+                <div class="movie">
+                    <img class="movie-number" src="./assets/images/Netflix_Numbers_1_to_10/number_10.png" id="movie10"
+                        alt="10">
+                    <img class="movie-poster" src="./assets/images/Tranding_section/Trend_Img10.webp" alt="Movie">
+                </div>
+            </div>
+
+            <!-- Left Scroll Arrow -->
+
+            <a class="scroll-arrow left-arrow" href="#movie1">
+                <span class="arrow-icon"></span>
+            </a>
+
+            <!-- Right Scroll Arrow -->
+
+            <a class="scroll-arrow right-arrow" href="#movie6">
+                <span class="arrow-icon"></span>
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Reasons to Join -->
+
+    <section class="reasons">
+
+        <h2>More reasons to join</h2>
+
+        <div class="reason-container">
+
+            <div class="reason-card">
+                <h3>Enjoy on your TV</h3>
+                <p>
+                    Watch on smart TVs, PlayStation,
+                    Xbox, Chromecast, Apple TV,
+                    Blu-ray players and more.
+                </p>
+
+                <img class="card-icon" src="./assets/images/Netflix_icons/tv.png" alt="TV">
+            </div>
+
+            <div class="reason-card">
+                <h3>Download your shows to watch offline</h3>
+                <p>
+                    Save your favourites easily
+                    and always have something
+                    to watch.
+                </p>
+                <img class="card-icon" src="./assets/images/Netflix_icons/download.png" alt="Download">
+            </div>
+
+            <div class="reason-card">
+                <h3>Watch everywhere</h3>
+                <p>
+                    Stream unlimited movies and TV
+                    shows on your phone, tablet,
+                    laptop, and TV.
+                </p>
+                <img class="card-icon" src="./assets/images/Netflix_icons/telescope.png" alt="Watch">
+            </div>
+
+            <div class="reason-card">
+                <h3>Create profiles for kids</h3>
+                <p>
+                    Send kids on adventures with
+                    their favourite characters
+                    in a space made just for them.
+                </p>
+                <img class="card-icon" src="./assets/images/Netflix_icons/kids.png" alt="Kids">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ Section -->
+
+    <section class="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-container">
+
+            <details class="faq-box">
+
+                <summary class="question">
+
+                    What is Netflix?
+
+                    <span class="material-symbols-outlined faq-icon">
+                    </span>
+
+                </summary>
+
+                <div class="answer">
+
+                    Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime,
+                    documentaries and more on thousands of internet-connected devices.
+
+                    <br><br>
+                    You can watch as much as you want, whenever you want, without a single ad all for one low monthly
+                    price. There's always something new to discover, and new TV shows and movies are added every week!
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-box">
+
+                <summary class="question">
+
+                    How much does Netflix cost?
+
+                    <span class="material-symbols-outlined faq-icon">
+                    </span>
+
+                </summary>
+
+                <div class="answer">
+
+                    Watch Netflix on your smartphone, tablet,
+                    Smart TV, laptop, or streaming device,
+                    all for one fixed monthly fee.
+                    Plans range from ₹149 to ₹649/month.
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-box">
+
+                <summary class="question">
+
+                    Where can I watch?
+
+                    <span class="material-symbols-outlined faq-icon">
+
+                    </span>
+
+                </summary>
+
+                <div class="answer">
+
+                    Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at
+                    netflix.com from your personal computer or on any internet-connected device that offers the Netflix
+                    app, including smart TVs, smartphones, tablets, streaming media players and game consoles.
+
+                    <br><br>
+                    You can also download your favourite shows with the iOS or Android app. Use downloads to watch while
+                    you're on the go and without an internet connection. Take Netflix with you anywhere.
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-box">
+
+                <summary class="question">
+
+                    How do I cancel?
+
+                    <span class="material-symbols-outlined faq-icon">
+
+                    </span>
+
+                </summary>
+
+                <div class="answer">
+
+                    Netflix is flexible. You can easily cancel your account online in two clicks. There are no
+                    cancellation fees start or stop your account anytime.
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-box">
+
+                <summary class="question">
+
+                    What can I watch on Netflix?
+
+                    <span class="material-symbols-outlined faq-icon">
+
+                    </span>
+
+                </summary>
+
+                <div class="answer">
+
+                    Netflix has an extensive library of feature films, documentaries, shows, anime, award-winning
+                    Netflix originals, and more. Watch as much as you want, anytime you want.
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-box">
+
+                <summary class="question">
+
+                    Is Netflix good for kids?
+
+                    <span class="material-symbols-outlined faq-icon">
+
+                    </span>
+
+                </summary>
+
+                <div class="answer">
+
+                    The Netflix Kids experience is included in your membership to give parents control while kids enjoy
+                    family-friendly TV shows and films in their own space.
+
+                    <br><br>
+                    Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of
+                    content kids can watch and block specific titles you don't want kids to see.
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- Bottom Email Section -->
+
+    <section class="bottom-email">
+
+        <p>
+            Ready to watch? Enter your email to create or restart your membership.
+        </p>
+
+        <div class="email-box">
+
+            <input type="email" placeholder="Email address">
+
+            <button>Get Started </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <p>Questions? Call <u>000-800-919-1743</u></p>
+
+        <div class="footer-links">
+
+            <div>
+                <a href="#">FAQ</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Privacy</a>
+                <a href="#">Speed Test</a>
+            </div>
+
+            <div>
+                <a href="#">Help Centre</a>
+                <a href="#">Jobs</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Legal Notices</a>
+            </div>
+
+            <div>
+                <a href="#">Account</a>
+                <a href="#">Ways to Watch</a>
+                <a href="#">Corporate Information</a>
+                <a href="#">Only on Netflix</a>
+            </div>
+
+            <div>
+                <a href="#">Media Centre</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="footer-language">
+
+            <span class="material-symbols-outlined">translate</span>
+
+            <select class="footer-language-select">
+                <option value="en">English</option>
+                <option value="hi">हिन्दी</option>
+            </select>
+
+            <span class="material-symbols-outlined">arrow_drop_down</span>
+
+        </div>
+
+        <p class="netflix-india">Netflix India</p>
+
+        <p class="captcha">
+            This page is protected by Google reCAPTCHA to ensure you're not a bot.
+        </p>
+
+    </footer>
 
 </body>
 
