@@ -1,0 +1,368 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Netflix Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #141414;
+  color: #ffffff;
+}
+
+.nav {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background-color: #141414;
+
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 1.5rem /*2.8rem 4%*/;
+  gap: 2rem;
+  margin: 0 auto;
+  max-width: 90rem;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+.logo img {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+
+.nav-options {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-evenly; */
+  gap: 28px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  flex-wrap: nowrap;
+
+  & > a {
+    text-decoration: none;
+    color: #c6aaaa;
+    background-color: #141414;
+    padding: 10px 14px;
+    border-radius: 999px;
+    transition: color 0.3s ease-in-out transform 0.4s ease-in-out;
+
+    /* & > span{
+            color: #c6aaaa;
+        } */
+  }
+}
+
+.more-drop {
+  display: flex;
+  text-align: center;
+  gap: 16px;
+  color: #c6aaaa;
+  transition: color 0.3s ease-in-out transform 0.4s ease-in-out;
+
+  & > :first-child {
+    line-height: 1.45;
+  }
+
+  & > :nth-child(2) {
+    font-size: larger;
+    line-height: 1.2;
+  }
+}
+
+.nav-options > a.active {
+  background-color: #3a3839;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.nav-options a:hover,
+.nav-options a:hover span {
+  color: white;
+  transform: scale(1.06);
+  font-weight: 700;
+}
+
+.nav-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+  font-size: 16px;
+
+  & > a .material-symbols-outlined {
+    font-size: 1.6rem;
+    color: white;
+  }
+}
+
+.notifications {
+  position: relative;
+
+  & > .eight {
+    position: absolute;
+    background-color: red;
+    border-radius: 50%;
+    color: white;
+    width: 1.1rem;
+    height: 1rem;
+    line-height: 1.2;
+    text-align: center;
+    font-size: 12px;
+    top: -5px;
+    right: -6px;
+    padding: 0 3px;
+  }
+}
+
+.nav-symbol a {
+  text-decoration: none;
+  color: white;
+}
+
+.kid-option,
+.smile-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  & > img {
+    border-radius: 0.3rem;
+  }
+}
+
+/* Popular Main Content */
+
+.popular-content {
+  width: 100%;
+  padding-left: 4%;
+  padding-top: 35px;
+  padding-bottom: 40px;
+}
+
+/* Popular Section */
+
+.popular-section {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+/* Section Heading */
+
+.popular-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+
+  color: #e5e5e5;
+
+  margin-bottom: 12px;
+}
+
+/* Landscape Movie Container */
+
+.popular-movie-container {
+  display: flex;
+  align-items: center;
+
+  column-gap: 6px;
+
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/* Hide Scrollbar */
+
+.popular-movie-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Landscape Movie Images */
+
+.popular-movie-container img {
+  width: 19%;
+  aspect-ratio: 16 / 9;
+
+  flex-shrink: 0;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  transition-property: transform;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+}
+
+/* Landscape Movie Hover */
+
+.popular-movie-container img:hover {
+  transform: scale(1.04);
+}
+
+/* Top 10 Ranking Container */
+
+.ranking-container {
+  display: flex;
+  align-items: center;
+
+  column-gap: 6px;
+
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/* Hide Ranking Scrollbar */
+
+.ranking-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Ranking Movie Card */
+
+.ranking-card {
+  width: 19%;
+  aspect-ratio: 7 / 5;
+
+  position: relative;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+
+  transition-property: transform;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+}
+
+/* Ranking Number Image */
+
+.ranking-number {
+  width: 59%;
+  height: 100%;
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  object-fit: contain;
+  object-position: right bottom;
+  filter: brightness(0.7) contrast(1.5);
+}
+
+/* Ranking Movie Poster */
+
+.ranking-poster {
+  width: 50%;
+  height: 100%;
+
+  position: absolute;
+
+  right: 0;
+  top: 0;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 4px;
+
+  z-index: 2;
+}
+
+/* Ranking Card Hover */
+
+.ranking-card:hover {
+  transform: scale(1.04);
+}
+
+/* footer */
+
+.footer {
+  width: 100%;
+  padding: 40px 40px;
+}
+
+.footer-inside {
+  width: 90rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 8rem;
+}
+
+.social-media {
+  display: flex;
+  align-self: flex-start;
+  padding: 0px 40px;
+  gap: 40px;
+}
+
+.footer-option-outer {
+  display: flex;
+  align-self: flex-start;
+  padding: 0px 40px;
+}
+
+.footer-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 100px;
+  padding: 40px 0px;
+
+  & > .footer-options-box a {
+    text-decoration: none;
+  }
+}
+
+.footer-options-box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  & > a {
+    text-decoration: none;
+    color: #c6aaaa;
+  }
+
+  & > a:hover {
+    text-decoration: underline;
+  }
+}
+
+.copyright {
+  display: flex;
+  align-self: flex-start;
+  padding: 0px 40px;
+  color: #c6aaaa;
+}
