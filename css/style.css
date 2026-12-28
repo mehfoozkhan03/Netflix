@@ -360,29 +360,86 @@ select {
   width: 100%;
 }
 
+/* Movie Viewport (Pure CSS: manual swipe/scroll + ::scroll-button arrows, zero JS) */
+
+.movie-viewport {
+  width: calc(100% - 72px);
+  margin: 0 36px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  anchor-name: --trending-carousel;
+}
+
+.movie-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+/* Pure CSS Native Carousel Arrow Buttons (Chrome 135+ / Edge 135+) */
+
+.movie-viewport::scroll-button(left),
+.movie-viewport::scroll-button(right) {
+  appearance: none;
+  width: 24px;
+  height: 120px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  color: #b3b3b3;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+
+  cursor: pointer;
+  user-select: none;
+
+  position: absolute;
+  position-anchor: --trending-carousel;
+  top: anchor(center);
+  transform: translateY(-50%);
+  z-index: 5;
+  transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.movie-viewport::scroll-button(left) {
+  content: "\2039" / "Scroll left";
+  right: calc(anchor(left) + 12px);
+}
+
+.movie-viewport::scroll-button(right) {
+  content: "\203A" / "Scroll right";
+  left: calc(anchor(right) + 12px);
+}
+
+.movie-viewport::scroll-button(left):hover,
+.movie-viewport::scroll-button(right):hover {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+.movie-viewport::scroll-button(left):disabled,
+.movie-viewport::scroll-button(right):disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
 /* Movie Container */
 
 .movie-container {
   display: flex;
   column-gap: 44px;
-  width: calc(100% - 72px);
-  min-width: 0;
-  overflow-x: auto;
-  overflow-y: hidden;
+  width: max-content;
   padding: 15px 22px;
-  margin: 0 36px;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
-}
-
-.movie-container::-webkit-scrollbar {
-  display: none;
-}
-
-/* Hide Scrollbar */
-
-.movie-container::-webkit-scrollbar {
-  display: none;
 }
 
 /* Movie Card */
@@ -393,6 +450,7 @@ select {
   height: 252px;
   flex-shrink: 0;
   position: relative;
+  scroll-snap-align: start;
   scroll-margin-left: 22px;
   cursor: pointer;
   transition-property: transform;
@@ -425,83 +483,6 @@ select {
   object-fit: contain;
   object-position: left bottom;
   z-index: 2;
-}
-
-/* Right Scroll Arrow Button */
-
-.scroll-arrow {
-  width: 24px;
-  height: 120px;
-  background-color: #1a1a1a;
-  border-radius: 8px;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  flex-shrink: 0;
-
-  text-decoration: none;
-  cursor: pointer;
-
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 5;
-}
-
-/* Arrow Icon */
-
-.arrow-icon {
-  width: 12px;
-  height: 12px;
-
-  border-right: 2px solid #b3b3b3;
-  border-bottom: 2px solid #b3b3b3;
-
-  transform: rotate(-45deg);
-}
-
-/* Arrow Hover Effect */
-
-.scroll-arrow:hover {
-  background-color: #333333;
-}
-
-.scroll-arrow:hover .arrow-icon {
-  border-right-color: white;
-  border-bottom-color: white;
-}
-
-/* Right Arrow */
-
-.right-arrow {
-  right: 0;
-}
-
-/* Left Arrow */
-
-.left-arrow {
-  left: 0;
-  display: none;
-}
-
-/* Left Arrow Icon */
-
-.left-arrow .arrow-icon {
-  transform: rotate(135deg);
-}
-
-/* Hide Right Arrow */
-
-.trending-wrapper:has(#movie6:target) .right-arrow {
-  display: none;
-}
-
-/* Show Left Arrow */
-
-.trending-wrapper:has(#movie6:target) .left-arrow {
-  display: flex;
 }
 
 /* Reasons Section */
@@ -840,4 +821,378 @@ select {
   font-size: 13px;
   color: #808080;
   margin-bottom: 0;
+}
+
+/* ===========================
+   Responsive Media Queries
+   =========================== */
+
+/* Compact Laptops & Landscape Tablets */
+@media (max-width: 1200px) {
+  .navbar,
+  .trending,
+  .reasons,
+  .faq,
+  .bottom-email,
+  .footer {
+    width: 88%;
+  }
+
+  .hero {
+    height: 40rem;
+  }
+
+  .hero-content h1 {
+    font-size: 46px;
+  }
+
+  .reason-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reason-card {
+    min-height: 220px;
+  }
+
+  .bottom-email .email-box input {
+    width: 460px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  .navbar,
+  .trending,
+  .reasons,
+  .faq,
+  .bottom-email,
+  .footer {
+    width: 92%;
+  }
+
+  .hero {
+    height: 36rem;
+  }
+
+  .logo-img {
+    width: 120px;
+  }
+
+  .language {
+    width: 140px;
+    height: 36px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content h3 {
+    font-size: 18px;
+  }
+
+  .email-box input {
+    width: 300px;
+    height: 52px;
+  }
+
+  .email-box button {
+    height: 52px;
+    font-size: 20px;
+    padding: 0 20px;
+  }
+
+  .bottom-email .email-box input {
+    width: 380px;
+  }
+
+  .movie-container {
+    column-gap: 32px;
+    padding: 15px 18px;
+  }
+
+  .movie {
+    width: 150px;
+    min-width: 150px;
+    height: 210px;
+  }
+
+  .movie-number {
+    width: 70px;
+    height: 82px;
+    left: -18px;
+    bottom: 14px;
+  }
+
+  .question {
+    min-height: 70px;
+    padding: 20px;
+    font-size: 20px;
+  }
+
+  .answer {
+    padding: 20px;
+    font-size: 18px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 20px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 640px) {
+  .navbar,
+  .trending,
+  .reasons,
+  .faq,
+  .bottom-email,
+  .footer {
+    width: calc(100% - 32px);
+  }
+
+  .hero {
+    height: auto;
+    min-height: 540px;
+    padding-bottom: 64px;
+  }
+
+  .navbar {
+    height: 72px;
+  }
+
+  .logo-img {
+    width: 96px;
+  }
+
+  .nav-buttons {
+    gap: 8px;
+  }
+
+  .language {
+    width: 118px;
+    height: 34px;
+  }
+
+  .language-select {
+    font-size: 13px;
+  }
+
+  .language .material-symbols-outlined {
+    font-size: 16px;
+  }
+
+  .language .material-symbols-outlined:first-child {
+    left: 8px;
+  }
+
+  .language .material-symbols-outlined:last-child {
+    right: 6px;
+  }
+
+  .sign-in {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+
+  .hero-content {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: calc(100% - 32px);
+    margin: 56px auto 0;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  .hero-content h3 {
+    font-size: 16px;
+    margin-top: 12px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+
+  .email-box {
+    flex-direction: column;
+    row-gap: 12px;
+    width: 100%;
+  }
+
+  .email-box input,
+  .bottom-email .email-box input {
+    width: 100%;
+    height: 48px;
+    font-size: 15px;
+  }
+
+  .email-box button {
+    height: 48px;
+    font-size: 18px;
+    padding: 0 22px;
+  }
+
+  .email-box button .material-symbols-outlined {
+    font-size: 22px;
+  }
+
+  .curve-container {
+    height: 56px;
+    margin-top: -36px;
+  }
+
+  .trending h2,
+  .reasons h2,
+  .faq h2 {
+    font-size: 20px;
+  }
+
+  .movie-viewport {
+    width: calc(100% - 56px);
+    margin: 0 28px;
+  }
+
+  .movie-container {
+    column-gap: 24px;
+    padding: 12px 16px;
+  }
+
+  .movie {
+    width: 124px;
+    min-width: 124px;
+    height: 174px;
+    scroll-margin-left: 16px;
+  }
+
+  .movie-number {
+    width: 56px;
+    height: 68px;
+    left: -15px;
+    bottom: 10px;
+  }
+
+  .movie-viewport::scroll-button(left),
+  .movie-viewport::scroll-button(right) {
+    width: 20px;
+    height: 92px;
+    font-size: 22px;
+  }
+
+  .movie-viewport::scroll-button(left) {
+    right: calc(anchor(left) + 8px);
+  }
+
+  .movie-viewport::scroll-button(right) {
+    left: calc(anchor(right) + 8px);
+  }
+
+  .reasons {
+    margin-top: 40px;
+  }
+
+  .reason-container {
+    grid-template-columns: 1fr;
+    row-gap: 12px;
+  }
+
+  .reason-card {
+    min-height: 170px;
+    padding: 20px 16px 76px;
+  }
+
+  .reason-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .reason-card p {
+    font-size: 14px;
+  }
+
+  .card-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .faq {
+    margin-top: 48px;
+  }
+
+  .question {
+    min-height: 60px;
+    padding: 16px;
+    font-size: 17px;
+  }
+
+  .faq-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .faq-icon::before {
+    width: 22px;
+    top: 10px;
+  }
+
+  .faq-icon::after {
+    height: 22px;
+    left: 10px;
+  }
+
+  .answer {
+    padding: 16px;
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .bottom-email {
+    margin-top: 48px;
+  }
+
+  .footer {
+    margin-top: 56px;
+    padding-bottom: 60px;
+  }
+
+  .footer > p {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+  }
+
+  .footer-links div {
+    row-gap: 12px;
+  }
+}
+
+/* Very Small Phones */
+@media (max-width: 380px) {
+  .logo-img {
+    width: 82px;
+  }
+
+  .language {
+    width: 104px;
+  }
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  .movie {
+    width: 112px;
+    min-width: 112px;
+    height: 158px;
+  }
 }

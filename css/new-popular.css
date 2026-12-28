@@ -1,3 +1,21 @@
+@font-face {
+  font-family: "Netflix Sans";
+  src: url("../assets/fonts/NetflixSans-Regular.otf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Netflix Sans";
+  src: url("../assets/fonts/NetflixSans-Medium.otf");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Netflix Sans";
+  src: url("../assets/fonts/NetflixSans-Bold.otf");
+  font-weight: 700;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -22,11 +40,10 @@ body {
 .navbar {
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
-  padding: 1.5rem /*2.8rem 4%*/;
+  justify-content: space-between;
+  padding: 1.25rem 4%;
   gap: 2rem;
-  margin: 0 auto;
-  max-width: 90rem;
+  width: 100%;
 }
 
 .logo {
@@ -42,41 +59,38 @@ body {
 .nav-options {
   display: flex;
   align-items: center;
-  /* justify-content: space-evenly; */
-  gap: 28px;
+  gap: 22px;
   margin: 0 auto;
-  font-size: 1.1rem;
+  font-size: 1rem;
   flex-wrap: nowrap;
+}
 
-  & > a {
-    text-decoration: none;
-    color: #c6aaaa;
-    background-color: #141414;
-    padding: 10px 14px;
-    border-radius: 999px;
-    transition: color 0.3s ease-in-out transform 0.4s ease-in-out;
-
-    /* & > span{
-            color: #c6aaaa;
-        } */
-  }
+.nav-options > a {
+  text-decoration: none;
+  color: #b3b3b3;
+  background-color: #141414;
+  padding: 9px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.25s ease-in-out, transform 0.25s ease-in-out;
 }
 
 .more-drop {
   display: flex;
-  text-align: center;
-  gap: 16px;
-  color: #c6aaaa;
-  transition: color 0.3s ease-in-out transform 0.4s ease-in-out;
+  align-items: center;
+  gap: 4px;
+  color: #b3b3b3;
+  transition: color 0.25s ease-in-out, transform 0.25s ease-in-out;
+}
 
-  & > :first-child {
-    line-height: 1.45;
-  }
+.more-drop > :first-child {
+  line-height: 1.2;
+}
 
-  & > :nth-child(2) {
-    font-size: larger;
-    line-height: 1.2;
-  }
+.more-drop > :nth-child(2) {
+  font-size: 20px;
+  line-height: 1;
 }
 
 .nav-options > a.active {
@@ -87,41 +101,46 @@ body {
 
 .nav-options a:hover,
 .nav-options a:hover span {
-  color: white;
-  transform: scale(1.06);
-  font-weight: 700;
+  color: #ffffff;
+  transform: scale(1.04);
 }
 
 .nav-symbol {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.8rem;
+  gap: 1.5rem;
   font-size: 16px;
+  flex-shrink: 0;
+}
 
-  & > a .material-symbols-outlined {
-    font-size: 1.6rem;
-    color: white;
-  }
+.nav-symbol > a .material-symbols-outlined {
+  font-size: 1.6rem;
+  color: white;
+  display: block;
 }
 
 .notifications {
   position: relative;
+}
 
-  & > .eight {
-    position: absolute;
-    background-color: red;
-    border-radius: 50%;
-    color: white;
-    width: 1.1rem;
-    height: 1rem;
-    line-height: 1.2;
-    text-align: center;
-    font-size: 12px;
-    top: -5px;
-    right: -6px;
-    padding: 0 3px;
-  }
+.notifications > .eight {
+  position: absolute;
+  background-color: #e50914;
+  border-radius: 50%;
+  color: #ffffff;
+  font-family: "Netflix Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  top: -6px;
+  right: -7px;
+  padding: 0;
 }
 
 .nav-symbol a {
@@ -134,11 +153,12 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+}
 
-  & > img {
-    border-radius: 0.3rem;
-  }
+.kid-option > img,
+.smile-section > img {
+  border-radius: 0.3rem;
 }
 
 /* Popular Main Content */
@@ -157,6 +177,16 @@ body {
   margin-bottom: 40px;
 }
 
+/* Section Header & Scroll Progress Bar */
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-right: 4%;
+  margin-bottom: 12px;
+}
+
 /* Section Heading */
 
 .popular-section h2 {
@@ -165,7 +195,133 @@ body {
 
   color: #e5e5e5;
 
-  margin-bottom: 12px;
+  margin-bottom: 0;
+}
+
+/* Netflix-style Segmented Scroll Indicator Bar */
+
+.scroll-indicator {
+  position: relative;
+  height: 2px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+  background: repeating-linear-gradient(
+    to right,
+    #4d4d4d 0px,
+    #4d4d4d 12px,
+    transparent 12px,
+    transparent 14px
+  );
+}
+
+.scroll-indicator.dashes-6 {
+  width: 82px;
+}
+
+.scroll-indicator.dashes-2 {
+  width: 26px;
+}
+
+.indicator-active {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 2px;
+  background-color: #b3b3b3;
+  transition: background-color 0.2s ease;
+}
+
+.popular-section:hover .indicator-active {
+  background-color: #ffffff;
+}
+
+/* Scroll-Driven Animation (Pure CSS, Zero JS) */
+
+@supports (timeline-scope: --row-scroll) and (animation-timeline: --row-scroll) {
+  .popular-section {
+    timeline-scope: --row-scroll;
+  }
+
+  .popular-movie-container,
+  .ranking-container {
+    scroll-timeline-name: --row-scroll;
+    scroll-timeline-axis: inline;
+  }
+
+  .scroll-indicator.dashes-6 .indicator-active {
+    animation: slide-indicator-6 steps(1, end) both;
+    animation-timeline: --row-scroll;
+  }
+
+  .scroll-indicator.dashes-2 .indicator-active {
+    animation: slide-indicator-2 steps(1, end) both;
+    animation-timeline: --row-scroll;
+  }
+}
+
+@keyframes slide-indicator-6 {
+  0% {
+    transform: translateX(0px);
+  }
+  16.67% {
+    transform: translateX(14px);
+  }
+  33.33% {
+    transform: translateX(28px);
+  }
+  50% {
+    transform: translateX(42px);
+  }
+  66.67% {
+    transform: translateX(56px);
+  }
+  83.33%,
+  100% {
+    transform: translateX(70px);
+  }
+}
+
+@keyframes slide-indicator-2 {
+  0% {
+    transform: translateX(0px);
+  }
+  50%,
+  100% {
+    transform: translateX(14px);
+  }
+}
+
+@keyframes slide-indicator-6-sm {
+  0% {
+    transform: translateX(0px);
+  }
+  16.67% {
+    transform: translateX(10px);
+  }
+  33.33% {
+    transform: translateX(20px);
+  }
+  50% {
+    transform: translateX(30px);
+  }
+  66.67% {
+    transform: translateX(40px);
+  }
+  83.33%,
+  100% {
+    transform: translateX(50px);
+  }
+}
+
+@keyframes slide-indicator-2-sm {
+  0% {
+    transform: translateX(0px);
+  }
+  50%,
+  100% {
+    transform: translateX(10px);
+  }
 }
 
 /* Landscape Movie Container */
@@ -184,8 +340,13 @@ body {
   scroll-behavior: smooth;
   scrollbar-width: none;
 
-  padding-top: 5px;
-  padding-bottom: 5px;
+  padding-top: 44px;
+  padding-bottom: 175px;
+  padding-right: 4%;
+  margin-top: -39px;
+  margin-bottom: -170px;
+
+  pointer-events: none;
 }
 
 /* Hide Scrollbar */
@@ -194,30 +355,224 @@ body {
   display: none;
 }
 
-/* Landscape Movie Images */
+/* Elevate hovered section above neighboring rows (below sticky navbar z-index: 100) */
 
-.popular-movie-container img {
+.popular-section:hover {
+  position: relative;
+  z-index: 20;
+}
+
+/* Landscape Movie Card */
+
+.movie-card {
   width: 19%;
-  aspect-ratio: 16 / 9;
-
+  position: relative;
   flex-shrink: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: 4px;
+  transform-origin: center center;
+  transition: transform 0.28s ease 0s, box-shadow 0.28s ease 0s, z-index 0s 0.28s;
+  z-index: 1;
+}
 
+.movie-card:first-child,
+.ranking-card:first-child {
+  transform-origin: left center;
+}
+
+.movie-card:last-child,
+.ranking-card:last-child {
+  transform-origin: right center;
+}
+
+.card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: #181818;
+  transition: border-radius 0.28s ease;
+}
+
+.card-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
   object-fit: cover;
   object-position: center;
-
-  border-radius: 4px;
-
-  cursor: pointer;
-
-  transition-property: transform;
-  transition-duration: 0.3s;
-  transition-timing-function: ease;
 }
 
 /* Landscape Movie Hover */
 
-.popular-movie-container img:hover {
-  transform: scale(1.04);
+.movie-card:hover {
+  transform: scale(1.16) translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.88);
+  z-index: 30;
+  transition: transform 0.28s ease 0.1s, box-shadow 0.28s ease 0.1s, z-index 0s 0.1s;
+}
+
+.movie-card:hover .card-media {
+  border-radius: 6px 6px 0 0;
+}
+
+/* Mute Button Overlay (bottom-right of image) */
+
+.mute-btn {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: rgba(20, 20, 20, 0.65);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease 0s, background-color 0.2s ease, border-color 0.2s ease;
+  z-index: 4;
+}
+
+.movie-card:hover .mute-btn,
+.ranking-card:hover .mute-btn {
+  opacity: 1;
+  transition-delay: 0.12s;
+}
+
+.mute-btn:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Netflix Hover Details Panel */
+
+.hover-details {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #181818;
+  border-radius: 0 0 6px 6px;
+  padding: 10px 11px 12px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.88);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  pointer-events: none;
+  transition: opacity 0.2s ease 0s, transform 0.2s ease 0s, visibility 0s 0.2s;
+}
+
+.movie-card:hover .hover-details,
+.ranking-card:hover .hover-details {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+  transition: opacity 0.22s ease 0.12s, transform 0.22s ease 0.12s, visibility 0s 0.12s;
+}
+
+.detail-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 7px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.detail-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 9px;
+}
+
+.actions-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.action-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  background-color: rgba(42, 42, 42, 0.65);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.action-btn:hover {
+  border-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.16);
+  transform: scale(1.06);
+}
+
+.action-btn.play-btn {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+}
+
+.action-btn.play-btn:hover {
+  background-color: #e6e6e6;
+  border-color: #e6e6e6;
+}
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 10px;
+  color: #bcbcbc;
+  margin-bottom: 7px;
+  line-height: 1;
+}
+
+.meta-badge {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 2px 4px;
+  font-size: 9px;
+  color: #d4d4d4;
+  letter-spacing: 0.2px;
+}
+
+.meta-hd {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 2px;
+  padding: 1px 4px;
+  font-size: 8.5px;
+  font-weight: 600;
+  color: #d4d4d4;
+}
+
+.detail-genres {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #e5e5e5;
+  line-height: 1.25;
+}
+
+.genre-dot {
+  color: #646464;
+  font-size: 10px;
 }
 
 /* Top 10 Ranking Container */
@@ -236,8 +591,13 @@ body {
   scroll-behavior: smooth;
   scrollbar-width: none;
 
-  padding-top: 5px;
-  padding-bottom: 5px;
+  padding-top: 44px;
+  padding-bottom: 175px;
+  padding-right: 4%;
+  margin-top: -39px;
+  margin-bottom: -170px;
+
+  pointer-events: none;
 }
 
 /* Hide Ranking Scrollbar */
@@ -250,17 +610,26 @@ body {
 
 .ranking-card {
   width: 19%;
-  aspect-ratio: 7 / 5;
 
   position: relative;
 
   flex-shrink: 0;
 
   cursor: pointer;
+  pointer-events: auto;
+  border-radius: 4px;
+  transform-origin: center center;
+  transition: transform 0.28s ease 0s, box-shadow 0.28s ease 0s, background-color 0.28s ease 0s, z-index 0s 0.28s;
+  z-index: 1;
+}
 
-  transition-property: transform;
-  transition-duration: 0.3s;
-  transition-timing-function: ease;
+.ranking-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 7 / 5;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-radius 0.28s ease;
 }
 
 /* Ranking Number Image */
@@ -301,68 +670,378 @@ body {
 /* Ranking Card Hover */
 
 .ranking-card:hover {
-  transform: scale(1.04);
+  background-color: #181818;
+  border-radius: 6px 6px 0 0;
+  transform: scale(1.16) translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.88);
+  z-index: 30;
+  transition: transform 0.28s ease 0.1s, box-shadow 0.28s ease 0.1s, background-color 0.28s ease 0.1s, z-index 0s 0.1s;
+}
+
+.ranking-card:hover .ranking-media {
+  border-radius: 6px 6px 0 0;
+}
+
+.ranking-card:hover .ranking-poster {
+  border-radius: 0 6px 0 0;
 }
 
 /* footer */
 
 .footer {
   width: 100%;
-  padding: 40px 40px;
+  padding: 48px 4% 40px;
 }
 
 .footer-inside {
-  width: 90rem;
+  width: 100%;
   margin: 0 auto;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  align-items: flex-start;
   flex-direction: column;
-  padding: 0 8rem;
 }
 
 .social-media {
   display: flex;
-  align-self: flex-start;
-  padding: 0px 40px;
-  gap: 40px;
+  align-items: center;
+  gap: 28px;
+}
+
+.social-media a {
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-media a:hover {
+  color: #b3b3b3;
+  transform: scale(1.08);
 }
 
 .footer-option-outer {
-  display: flex;
-  align-self: flex-start;
-  padding: 0px 40px;
+  width: 100%;
 }
 
 .footer-options {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 100px;
-  padding: 40px 0px;
-
-  & > .footer-options-box a {
-    text-decoration: none;
-  }
+  gap: 32px;
+  width: 100%;
+  padding: 32px 0;
 }
 
 .footer-options-box {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 16px;
+}
 
-  & > a {
-    text-decoration: none;
-    color: #c6aaaa;
-  }
+.footer-options-box a {
+  text-decoration: none;
+  color: #b3b3b3;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
 
-  & > a:hover {
-    text-decoration: underline;
-  }
+.footer-options-box a:hover {
+  color: #ffffff;
+  text-decoration: underline;
 }
 
 .copyright {
-  display: flex;
-  align-self: flex-start;
-  padding: 0px 40px;
-  color: #c6aaaa;
+  color: #808080;
+  font-size: 13px;
+}
+
+/* ===========================
+   Responsive Media Queries
+   =========================== */
+
+/* Compact Laptops */
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 1.1rem 4%;
+    gap: 1.2rem;
+  }
+
+  .nav-options {
+    gap: 14px;
+    font-size: 0.95rem;
+  }
+
+  .nav-options > a {
+    padding: 8px 10px;
+  }
+
+  .nav-symbol {
+    gap: 1.1rem;
+  }
+
+  .movie-card,
+  .ranking-card {
+    width: 24%;
+  }
+
+  .footer-options {
+    gap: 48px;
+  }
+}
+
+/* Landscape Tablets */
+@media (max-width: 960px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 1rem 4%;
+    gap: 0.75rem 1rem;
+  }
+
+  .nav-options {
+    order: 3;
+    width: 100%;
+    margin: 0;
+    gap: 10px;
+    font-size: 0.92rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 4px 0;
+  }
+
+  .nav-options::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-options > a {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 7px 12px;
+  }
+
+  .more-drop {
+    gap: 6px;
+  }
+
+  .movie-card,
+  .ranking-card {
+    width: 31.5%;
+  }
+
+  .movie-card:hover,
+  .ranking-card:hover {
+    transform: scale(1.08) translateY(-4px);
+  }
+
+  .popular-movie-container,
+  .ranking-container {
+    padding-top: 32px;
+    padding-bottom: 145px;
+    margin-top: -27px;
+    margin-bottom: -140px;
+  }
+
+  .footer {
+    padding: 36px 4%;
+  }
+
+  .footer-options {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 40px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 640px) {
+  .logo img {
+    height: 22px;
+  }
+
+  .nav-symbol {
+    gap: 0.85rem;
+  }
+
+  .nav-symbol > a .material-symbols-outlined {
+    font-size: 1.4rem;
+  }
+
+  .kid-option span {
+    display: none;
+  }
+
+  .kid-option img,
+  .smile-section img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .smile-section {
+    gap: 2px;
+  }
+
+  .nav-options {
+    font-size: 0.85rem;
+    gap: 6px;
+  }
+
+  .nav-options > a {
+    padding: 6px 10px;
+  }
+
+  .popular-content {
+    padding-top: 22px;
+    padding-bottom: 24px;
+  }
+
+  .popular-section {
+    margin-bottom: 28px;
+  }
+
+  .popular-section h2 {
+    font-size: 18px;
+  }
+
+  .scroll-indicator.dashes-6 {
+    width: 58px;
+    background: repeating-linear-gradient(
+      to right,
+      #4d4d4d 0px,
+      #4d4d4d 8px,
+      transparent 8px,
+      transparent 10px
+    );
+  }
+
+  .scroll-indicator.dashes-2 {
+    width: 18px;
+    background: repeating-linear-gradient(
+      to right,
+      #4d4d4d 0px,
+      #4d4d4d 8px,
+      transparent 8px,
+      transparent 10px
+    );
+  }
+
+  .indicator-active {
+    width: 8px;
+  }
+
+  @supports (timeline-scope: --row-scroll) and (animation-timeline: --row-scroll) {
+    .scroll-indicator.dashes-6 .indicator-active {
+      animation: slide-indicator-6-sm steps(1, end) both;
+      animation-timeline: --row-scroll;
+    }
+
+    .scroll-indicator.dashes-2 .indicator-active {
+      animation: slide-indicator-2-sm steps(1, end) both;
+      animation-timeline: --row-scroll;
+    }
+  }
+
+  .movie-card,
+  .ranking-card {
+    width: 46%;
+  }
+
+  .popular-movie-container,
+  .ranking-container {
+    column-gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 120px;
+    margin-top: -3px;
+    margin-bottom: -115px;
+  }
+
+  .movie-card:hover,
+  .ranking-card:hover {
+    transform: scale(1.03) translateY(-2px);
+  }
+
+  .hover-details {
+    padding: 8px 8px 10px;
+  }
+
+  .detail-title {
+    font-size: 10.5px;
+    margin-bottom: 5px;
+  }
+
+  .action-btn {
+    width: 24px;
+    height: 24px;
+  }
+
+  .detail-meta,
+  .detail-genres {
+    font-size: 9.5px;
+  }
+
+  .footer {
+    padding: 28px 16px 40px;
+  }
+
+  .footer-inside {
+    padding: 0;
+  }
+
+  .social-media {
+    gap: 24px;
+  }
+
+  .footer-options {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 20px;
+    padding: 28px 0;
+    font-size: 13px;
+  }
+
+  .footer-options-box {
+    gap: 14px;
+  }
+
+  .copyright {
+    font-size: 12px;
+  }
+}
+
+/* Very Small Phones */
+@media (max-width: 420px) {
+  .movie-card,
+  .ranking-card {
+    width: 72%;
+  }
+
+  .footer-options {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Touch Devices: disable sticky hover popups so scrolling stays smooth */
+@media (hover: none) {
+  .popular-movie-container,
+  .ranking-container {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    margin-top: 0;
+    margin-bottom: 0;
+    pointer-events: auto;
+  }
+
+  .movie-card:hover,
+  .ranking-card:hover {
+    transform: none;
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  .movie-card:hover .hover-details,
+  .ranking-card:hover .hover-details,
+  .movie-card:hover .mute-btn,
+  .ranking-card:hover .mute-btn {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
 }
